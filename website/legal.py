@@ -4,10 +4,9 @@ UPDATED = 'November 27, 2026'
 def legal_page(sections):
     toc = ''.join(f'<li><a href="#{sid}">{t}</a></li>' for sid, t, _ in sections)
     body = ''.join(f'<h2 id="{sid}">{t}</h2>{html}' for sid, t, html in sections)
-    return f'''<section class="tight"><div class="wrap"><div class="legal">
-<p class="updated">Last updated: {UPDATED}</p>
+    return f'''<section class="s-paper sec-sm"><div class="wrap"><div class="legal">
 <nav class="toc" aria-label="On this page"><strong>On this page</strong><ol>{toc}</ol></nav>
-{body}
+<div class="prose"><p class="muted small">Last updated: {UPDATED}</p>{body}</div>
 </div></div></section>'''
 
 PRIVACY = [
@@ -56,10 +55,10 @@ TERMS = [
 
 page('privacy.html', 'Privacy Policy | ClinicRelay VA',
      'How ClinicRelay VA collects, uses and protects information shared through clinicrelayva.com.',
-     page_hero('Privacy Policy', 'Legal', 'Privacy Policy', 'How we collect, use and protect your information.') + legal_page(PRIVACY))
+     page_hero('Privacy Policy', 'Legal', 'Privacy Policy', 'How we collect, use and protect your information.', btns=False) + legal_page(PRIVACY))
 page('terms.html', 'Terms of Service | ClinicRelay VA',
      'The terms that apply to the ClinicRelay VA website and medical virtual assistant services.',
-     page_hero('Terms of Service', 'Legal', 'Terms of Service', 'The terms that apply to our website and services.') + legal_page(TERMS))
+     page_hero('Terms of Service', 'Legal', 'Terms of Service', 'The terms that apply to our website and services.', btns=False) + legal_page(TERMS))
 
 # sitemap + robots for Google Search Console
 SITE = 'https://clinicrelayva.com/'

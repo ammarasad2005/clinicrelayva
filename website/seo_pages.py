@@ -236,69 +236,100 @@ SEO_PAGES = [
 ]
 SEO_BY_FILE = {p['file']: p for p in SEO_PAGES}
 
+SEO_IMG = {  # hero image, full-bleed band image
+ 'virtual-medical-receptionist.html': ('role-receptionist', 'front-desk', 'phonein'),
+ 'virtual-medical-scribe.html': ('role-scribe', 'laptop', 'doc'),
+ 'bilingual-medical-virtual-assistant.html': ('role-bilingual', 'waiting-room', 'lang'),
+ 'medical-billing-virtual-assistant.html': ('role-billing', 'calculator', 'receipt'),
+ 'insurance-verification-prior-authorization.html': ('role-insurance', 'filing', 'shield'),
+ 'dental-virtual-assistant.html': ('role-dental', 'hallway', 'tooth'),
+}
+
 def seo_body(p):
-    tasks = ''.join(f'<div class="card spot">{icon(k)}<h3>{t}</h3><p>{d}</p></div>' for k,t,d in p['tasks'])
+    hero_img, band_img, ic = SEO_IMG[p['file']]
+    tasks = ''.join(f'<div class="card">{icon(k)}<h3>{t}</h3><p>{d}</p></div>' for k,t,d in p['tasks'])
     day = ''.join(f'<li><time>{t}</time><p>{d}</p></li>' for t,d in p['day'])
     chips = ''.join(f'<span>{s}</span>' for s in p['systems'])
-    faqs = ''.join(f'<details data-reveal><summary>{q}</summary><p class="ans">{a}</p></details>' for q,a in p['faqs'])
-    rel = ''.join(f'<a class="card spot rel" href="{r}"><h3>{SEO_BY_FILE[r]["nav"]}</h3><span class="link">Learn more {ARROW}</span></a>' for r in p['related'])
+    faqs = faq_list([(None, q, a) for q, a in p['faqs']])
+    rel = ''.join(f'<a class="card" href="{r}">{icon(SEO_IMG[r][2])}<h3>{SEO_BY_FILE[r]["nav"]}</h3><p>{SEO_BY_FILE[r]["lead"].split(". ")[0]}.</p><span class="link">Learn more {ARROW}</span></a>' for r in p['related'])
     intro = ''.join(f'<p class="lead" data-reveal>{x}</p>' for x in p['intro'])
     outcomes = ''.join(f'<li>{x}</li>' for x in p['outcomes'])
-    return f'''{page_hero('<a href="services.html">Services</a> / ' + p['nav'], p['eyebrow'], p['h1'], p['lead'])}
-<section>
- <div class="wrap split">
-  <div>
-   <div class="eyebrow" data-reveal>Why it matters</div>
-   {intro}
-   <ul class="check" data-stagger>{outcomes}</ul>
-   <div class="callout" data-reveal><span class="ci">?</span><p><b style="color:var(--aub)">Signs you need this:</b> {'; '.join((x[0].lower()+x[1:]) if x[1].islower() else x for x in p['signs'])}.</p></div>
-   <div class="cta-row" data-reveal><a href="contact.html" class="btn btn-primary">Start your free trial {ARROW}</a></div>
+    signs = '; '.join((x[0].lower()+x[1:]) if x[1].islower() else x for x in p['signs'])
+    aside = f'''<div class="float" style="left:-22px;bottom:-26px;max-width:290px" aria-hidden="true">
+ <div class="t"><span>Works in your systems</span></div>
+ <div class="pills" style="margin-top:6px">{''.join(f'<span>{s}</span>' for s in p['systems'][:4])}</div>
+</div>'''
+    hero = f'''<section class="s-hero page-hero">
+ <div class="wrap row">
+  <div class="col-wide">
+   <div class="crumb load" style="--i:0"><a href="index.html">Home</a> / <a href="services.html">Services</a> / {p['nav']}</div>
+   <p class="eyebrow amber load" style="--i:1;display:flex;align-items:center;gap:10px">{icon(ic)}{p['eyebrow']}</p>
+   <h1 class="display-sm load" style="--i:2">{p['h1']}</h1>
+   <p class="lead load" style="--i:3">{p['lead']}</p>
+   <div class="btns load" style="--i:4"><a href="contact.html" class="btn btn-cta btn-lg" data-track="Service hero: start free trial">Start your free trial {ARROW}</a><a href="#pricing" class="btn btn-outline btn-lg">Pricing &amp; trial</a></div>
   </div>
-  <div class="media img-reveal"><img src="{IMG[p['img']]}" alt="{p['alt']}" loading="lazy" style="height:520px"></div>
+  <div class="hero-media load" style="--i:2">{ph(hero_img, ALT[hero_img], '(min-width: 1024px) 40vw, 100vw', eager=True)}{aside}</div>
+ </div>
+</section>'''
+    return f'''{hero}
+<section class="s-paper sec">
+ <div class="wrap row" style="align-items:flex-start">
+  <div class="col-wide">
+   <p class="eyebrow" data-reveal>Why it matters</p>
+   {intro}
+   <div class="callout" data-reveal>{icon('clip')}<p><b style="color:var(--ink)">Signs you need this:</b> {signs}.</p></div>
+  </div>
+  <div class="col card" data-reveal>
+   <h2 class="h3" style="font-size:20px">What changes for your practice</h2>
+   <ul class="check">{outcomes}</ul>
+   <div class="btns"><a href="contact.html" class="btn btn-cta" data-track="Service outcomes: start free trial">Start your free trial {ARROW}</a></div>
+  </div>
  </div>
 </section>
 
-<section class="lav">
+<section class="s-sage sec">
  <div class="wrap">
-  <div class="head" data-reveal><div class="eyebrow">What they handle</div><h2>Tasks your {p['nav'].lower()} takes on.</h2></div>
+  <div class="head" data-reveal><p class="eyebrow">What they handle</p><h2 class="h2">Tasks your {p['nav'].lower()} takes on.</h2></div>
   <div class="grid g3" data-stagger>{tasks}</div>
  </div>
 </section>
 
-<section>
- <div class="wrap split day-split">
-  <div>
-   <div class="head" data-reveal><div class="eyebrow">A typical day</div><h2>What a day looks like.</h2><p class="lead">An example schedule. Your assistant follows your hours, time zone and priorities.</p></div>
+<section class="s-night sec" id="pricing">
+ <div class="wrap row" style="align-items:flex-start">
+  <div class="col-wide">
+   <div class="head" data-reveal style="margin-bottom:16px"><p class="eyebrow">A typical day</p><h2 class="h2">What a day looks like.</h2><p class="lead">An example schedule. Your assistant follows your hours, time zone and priorities.</p></div>
    <ol class="day" data-stagger>{day}</ol>
   </div>
-  <div class="card side-card" data-reveal>
+  <div class="col side" data-reveal>
    <h3>Works in your systems</h3>
-   <p class="muted">Your assistant uses your own logins and software, for example:</p>
-   <div class="chips">{chips}</div>
+   <p class="muted" style="margin-top:6px">Your assistant uses your own logins and software, for example:</p>
+   <div class="pills">{chips}</div>
    <hr>
    <h3>Pricing &amp; trial</h3>
-   <p>{RATES}</p>
+   <p style="margin-top:6px">{RATES}</p>
    <ul class="check"><li>Free 1-week trial</li><li>You interview your assistant first</li><li>BAA signed before any access</li><li>14 days' notice to stop</li></ul>
-   <a href="pricing.html" class="link">See full pricing {ARROW}</a>
+   <div class="btns" style="margin-top:20px"><a href="pricing.html" class="link">See full pricing {ARROW}</a></div>
   </div>
  </div>
 </section>
 
-<section class="lav">
- <div class="wrap" style="max-width:900px">
-  <div class="head" data-reveal><div class="eyebrow">FAQ</div><h2>Questions about this service.</h2></div>
+<section class="band band-plain" aria-hidden="true">{img(band_img, '', '100vw')}</section>
+
+<section class="s-paper sec">
+ <div class="wrap narrow">
+  <div class="head" data-reveal><p class="eyebrow">FAQ</p><h2 class="h2">Questions about this service.</h2></div>
   {faqs}
  </div>
 </section>
 
-<section class="tight">
+<section class="s-paper sec-sm" style="padding-top:0">
  <div class="wrap">
-  <div class="head" data-reveal><div class="eyebrow">Related services</div><h2>Often combined with.</h2></div>
+  <div class="head" data-reveal><p class="eyebrow">Related services</p><h2 class="h2">Often combined with.</h2></div>
   <div class="grid g3" data-stagger>{rel}</div>
  </div>
 </section>
 
-{cta_band(*p['cta'])}'''
+{cta_band(*p['cta'], pic='consult', surface='s-sand')}'''
 
 def seo_schema(p):
     url = SITE + p['file']

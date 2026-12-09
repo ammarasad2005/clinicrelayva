@@ -181,20 +181,20 @@ ARTICLES = [
 ]
 
 def article_page(a):
-    faqs = ''.join(f'<details><summary>{q}</summary><p class="ans">{ans}</p></details>' for q, ans in a['faqs'])
-    links = ''.join(f'<a href="{h}" class="badge b-lav" style="text-decoration:none">{t}</a>' for t, h in a['links'])
-    others = ''.join(f'<a class="card spot rel" href="blog/{o["slug"]}.html"><span class="muted" style="font-size:14px">{o["tag"]}</span><h3>{o["title"]}</h3><span class="link">Read article {ARROW}</span></a>' for o in ARTICLES if o is not a)
+    faqs = faq_list([(None, q, ans) for q, ans in a['faqs']], reveal=False)
+    links = ''.join(f'<a href="{h}">{t}</a>' for t, h in a['links'])
+    others = ''.join(f'<a class="card post" href="blog/{o["slug"]}.html"><span class="chip back">{o["tag"]}</span><h3>{o["title"]}</h3><span class="link">Read article {ARROW}</span></a>' for o in ARTICLES if o is not a)
     body = f'''<article>
-<section class="page-hero">
- <div class="wrap" style="max-width:820px">
+<section class="s-hero page-hero">
+ <div class="wrap" style="max-width:860px">
   <div class="crumb load" style="--i:0"><a href="index.html">Home</a> / <a href="blog.html">Blog</a> / {a['tag']}</div>
-  <div class="eyebrow load" style="--i:1">{a['tag']}</div>
-  <h1 data-words>{a['title']}</h1>
+  <p class="eyebrow amber load" style="--i:1">{a['tag']}</p>
+  <h1 class="display-sm load" style="--i:2">{a['title']}</h1>
   <p class="byline load" style="--i:3">By ClinicRelay VA Team · <time datetime="{a['date']}">{a['date_h']}</time> · {a['read']}</p>
  </div>
 </section>
-<section class="tight">
- <div class="wrap prose" style="max-width:820px">
+<section class="s-paper sec-sm">
+ <div class="wrap prose" style="max-width:860px">
   {a['body']}
   <h2 id="faq">Frequently asked questions</h2>
   {faqs}
@@ -202,8 +202,8 @@ def article_page(a):
  </div>
 </section>
 </article>
-{('<section class="lav tight"><div class="wrap"><div class="head" data-reveal><div class="eyebrow">More from the blog</div></div><div class="grid g3">' + others + '</div></div></section>') if others else ''}
-{cta_band('See the difference for yourself.','Interview a matched assistant and try them free for one week.')}'''
+{('<section class="s-sage sec-sm"><div class="wrap"><div class="head" data-reveal><p class="eyebrow">More from the blog</p></div><div class="grid g3">' + others + '</div></div></section>') if others else ''}
+{cta_band('See the difference for yourself.','Interview a matched assistant and try them free for one week.', pic='desk-coffee')}'''
     url = SITE + a['file']
     schema = [
      {"@context":"https://schema.org","@type":"BlogPosting","headline":a['title'],"description":a['desc'],"datePublished":a['date'],"dateModified":a['date'],
@@ -220,8 +220,9 @@ os.makedirs(os.path.join(OUT, 'blog'), exist_ok=True)
 for a in ARTICLES:
     article_page(a)
 
-cards = ''.join(f'''<a class="card spot post" href="blog/{a['slug']}.html"><span class="badge b-lav">{a['tag']}</span><h2>{a['title']}</h2><p>{a['summary']}</p><span class="muted" style="font-size:14px">{a['date_h']} · {a['read']}</span><span class="link">Read article {ARROW}</span></a>''' for a in ARTICLES)
-blog = f'''{page_hero('Blog','Blog','Guides for busy medical practices.','Straight answers about costs, HIPAA and getting more done with a virtual assistant.')}
-<section class="tight"><div class="wrap"><div class="grid g2" data-stagger>{cards}</div></div></section>
-{cta_band()}'''
+BLOG_IMG = {'medical-virtual-assistant-cost': 'calculator', 'is-a-virtual-medical-assistant-hipaa-compliant': 'laptop-lock'}
+cards = ''.join(f'''<a class="card role post" href="blog/{a['slug']}.html">{ph(BLOG_IMG.get(a['slug'], 'desk-coffee'), '', '(min-width: 1024px) 50vw, 100vw')}<div class="body"><span class="chip back" style="align-self:flex-start">{a['tag']}</span><h2>{a['title']}</h2><p>{a['summary']}</p><p class="tiny muted" style="margin-top:14px">{a['date_h']} · {a['read']}</p><div class="foot"><span class="link">Read article {ARROW}</span></div></div></a>''' for a in ARTICLES)
+blog = f'''{page_hero('Blog','Blog','Guides for busy medical practices.','Straight answers about costs, HIPAA and getting more done with a virtual assistant.', btns=False)}
+<section class="s-paper sec-sm"><div class="wrap"><div class="grid g2" data-stagger>{cards}</div></div></section>
+{cta_band(pic='desk-coffee', surface='s-sand')}'''
 page('blog.html','Blog: Guides for Medical Practices | ClinicRelay VA','Guides for US medical practices on virtual assistant costs, HIPAA compliance and running a more efficient front office.',blog)

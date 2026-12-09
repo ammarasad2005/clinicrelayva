@@ -16,148 +16,212 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#2A1238">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232A1238'/%3E%3Cg transform='translate(4 6) scale(.82)'%3E%3Crect x='12' y='18' width='10' height='28' rx='2.5' fill='%23FF6A4D'/%3E%3Crect x='3' y='27' width='28' height='10' rx='2.5' fill='%23FF6A4D'/%3E%3Cpath d='M38 21a15 15 0 0 1 0 22' fill='none' stroke='%23FFF7EE' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M50 12a28 28 0 0 1 0 40' fill='none' stroke='%23FFC857' stroke-width='7' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#14201C">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Sans:wght@600&family=Newsreader:opsz,wght@6..72,400..600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__cr)document.documentElement.classList.remove('js')},2500);</script>
+
+<link rel="preload" as="image" href="assets/img/check-in-895.webp" imagesrcset="assets/img/check-in-640.webp 640w, assets/img/check-in-895.webp 895w" imagesizes="(min-width: 1024px) 40vw, 100vw">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "ClinicRelay VA", "url": "https://clinicrelayva.com", "email": "info@clinicrelayva.com", "address": {"@type": "PostalAddress", "addressLocality": "Miami", "addressRegion": "FL", "addressCountry": "US"}, "description": "HIPAA-trained medical virtual assistants for US healthcare practices, available 24/7/365."}</script>
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-<header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
  <div class="wrap nav">
-  <a href="index.html" class="logo" aria-label="ClinicRelay VA home">
-   <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true" style="overflow:visible"><rect x="13" y="20" width="8" height="24" rx="2.5" fill="#FF6A4D"/><rect x="5" y="28" width="24" height="8" rx="2.5" fill="#FF6A4D"/><path d="M36 22a14 14 0 0 1 0 20" fill="none" stroke="#2A1238" stroke-width="5" stroke-linecap="round"/><path d="M44 15a23 23 0 0 1 0 34" fill="none" stroke="#5B3F73" stroke-width="5" stroke-linecap="round"/><path d="M52 8a32 32 0 0 1 0 48" fill="none" stroke="#FFC857" stroke-width="5" stroke-linecap="round"/></svg>
-   <div><div class="logo-word">Clinic<span>Relay</span> VA</div><div class="logo-tag">MEDICAL VIRTUAL ASSISTANTS</div></div>
-  </a>
-  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2A1238" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <ul class="menu" id="menu"><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="security.html">Security</a></li><li><a href="about.html">About</a></li><li><a href="faq.html">FAQ</a></li></ul>
-  <a href="contact.html" class="btn btn-primary">Start free trial</a>
+  <a href="index.html" class="logo" aria-label="ClinicRelay VA home"><svg width="32" height="32" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#14201C" stroke-width="7" stroke-linecap="round"><path d="M8.5 39.5V22A14 14 0 0 1 22.5 8"/><path d="M8.5 39.5V22A14 14 0 0 1 22.5 8" transform="rotate(180 24 24)"/></g><circle cx="24" cy="24" r="5" fill="#F0A050"/></svg><span class="logo-word">ClinicRelay</span></a>
+  <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="#14201C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="#14201C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <ul class="menu" id="menu"><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="security.html">Security</a></li><li><a href="about.html">About</a></li><li><a href="faq.html">FAQ</a></li><li class="m-only"><a href="contact.html" class="btn btn-cta" data-track="Menu: start free trial">Start free trial</a></li></ul>
+  <a href="contact.html" class="btn btn-cta" data-track="Header: start free trial">Start free trial</a>
  </div>
 </header>
-<main>
-<section class="hero">
- <div class="wrap hero-grid">
-  <div>
-   <div class="eyebrow load" style="--i:0">Medical virtual assistants for US practices</div>
-   <h1 data-words>More time for patients. Less time on paperwork.</h1>
-   <p class="sub load" style="--i:3">Get a trained, HIPAA-ready virtual assistant who works like part of your team, without the cost and hassle of hiring in-house.</p>
-   <div class="cta-row load" style="--i:4"><a href="contact.html" class="btn btn-primary">Start your free trial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="services.html" class="btn btn-outline">Explore services</a></div>
+<main id="main">
+<section class="s-hero hero">
+ <div class="wrap row">
+  <div class="col-wide">
+   <p class="hero-pill load" style="--i:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>HIPAA-trained · BAA signed with every practice</p>
+   <h1 class="display load" style="--i:1">More time for patients. <span class="mark">Less time on paperwork.</span></h1>
+   <p class="lead load" style="--i:2">Get a trained, HIPAA-ready virtual assistant who works like part of your team, without the cost and hassle of hiring in-house.</p>
+   <div class="btns load" style="--i:3"><a href="contact.html" class="btn btn-cta btn-lg" data-track="Home hero: start free trial">Start your free trial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="services.html" class="btn btn-outline btn-lg">Explore services</a></div>
+   <ul class="minis load" style="--i:4"><li><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c1-4 3.5-6 7-6s6 2 7 6"/><path d="M16 11l2 2 4-4"/></svg></span>Interview<br>first</li><li><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span>Free<br>1-week trial</li><li><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5V3h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg></span>14 days’<br>notice</li></ul>
   </div>
   <div class="hero-media load" style="--i:2">
-   <div class="hero-blob" aria-hidden="true"></div>
-   <div class="frame"><img data-parallax src="https://images.pexels.com/photos/7195308/pexels-photo-7195308.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Medical virtual assistant in scrubs with a headset, smiling at her laptop" fetchpriority="high"></div>
-   <div class="float" style="left:-34px;top:54px"><span class="ci" style="background:var(--ok-bg);color:var(--ok)">✓</span><div>HIPAA-trained<small>BAA signed with every practice</small></div></div>
-   <div class="float" style="right:-26px;top:52%;animation-delay:-2s"><span class="ci" style="background:var(--lav);color:var(--plum)">24/7</span><div>Always covered<small>Every hour, every day</small></div></div>
-   <div class="float" style="left:30px;bottom:-26px;animation-delay:-4s"><span class="ci" style="background:var(--peach);color:var(--coral-d)">1 wk</span><div>Free trial<small>No setup fees</small></div></div>
+   <div class="ph"><span class="tag-illus">Illustrative image</span><img src="assets/img/check-in-895.webp" srcset="assets/img/check-in-640.webp 640w, assets/img/check-in-895.webp 895w" sizes="(min-width: 1024px) 40vw, 100vw" width="895" height="1120" alt="A front-desk staff member at a small clinic greeting an older patient at check-in" fetchpriority="high" style="object-position:50% 22%"></div>
+   <div class="float top float-anim" style="left:-28px;top:24px;width:210px" aria-hidden="true">
+ <div class="t"><span>Eligibility check</span><span class="chip ok">Active</span></div>
+ <p style="font-weight:600">Sample Health Plan</p><p class="tiny muted">Co-pay $30 · verified before the visit</p>
+</div>
+<div class="float" style="right:-20px;bottom:-34px;width:min(300px,90%)">
+ <div class="t"><span>End-of-shift hand-off</span><span>Sample data</span></div>
+ <div class="row-i"><span>Overnight voicemails returned</span><span class="chip ok">Done</span></div>
+ <div class="row-i"><span>New patient booked, Thu 10:30</span><span class="chip ok">Done</span></div>
+ <div class="row-i"><span>Tomorrow’s insurance verified</span><span class="chip ok">Done</span></div>
+ <div class="row-i"><span>Refill request to your nurse</span><span class="chip back">Handed back</span></div>
+</div>
   </div>
  </div>
 </section>
 
-<div class="logos-strip">
- <div class="wrap"><p class="logos-title" data-reveal>Works inside the EHR and EMR systems you already use</p></div>
- <div class="marquee" aria-label="EHR and EMR systems our assistants work in"><div class="marquee-track"><span class="logo-tile">Epic</span><span class="logo-tile">Oracle Health (Cerner)</span><span class="logo-tile">athenahealth</span><span class="logo-tile">eClinicalWorks</span><span class="logo-tile">NextGen</span><span class="logo-tile">AdvancedMD</span><span class="logo-tile">Tebra / Kareo</span><span class="logo-tile">Veradigm</span><span class="logo-tile">Office Ally</span><span class="logo-tile">Practice Fusion</span><span class="logo-tile">DrChrono</span><span class="logo-tile">ModMed</span><span class="logo-tile">Dentrix</span><span class="logo-tile">Eaglesoft</span><span class="logo-tile">Open Dental</span><span class="logo-tile">Epic</span><span class="logo-tile">Oracle Health (Cerner)</span><span class="logo-tile">athenahealth</span><span class="logo-tile">eClinicalWorks</span><span class="logo-tile">NextGen</span><span class="logo-tile">AdvancedMD</span><span class="logo-tile">Tebra / Kareo</span><span class="logo-tile">Veradigm</span><span class="logo-tile">Office Ally</span><span class="logo-tile">Practice Fusion</span><span class="logo-tile">DrChrono</span><span class="logo-tile">ModMed</span><span class="logo-tile">Dentrix</span><span class="logo-tile">Eaglesoft</span><span class="logo-tile">Open Dental</span></div></div>
-</div>
+<section class="trust" aria-label="What every practice gets">
+ <div class="wrap">
+  <ul>
+   <li><span class="tile pine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 15l2 2 4-4"/></svg></span><span><b>BAA signed with every practice</b><span>Before any patient data is shared</span></span></li>
+   <li><span class="tile pine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg></span><span><b>Company-owned computers</b><span>VPN, screenshot and USB blocking</span></span></li>
+   <li><span class="tile pine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>Every US time zone</b><span>Days, nights, weekends · 24/7/365</span></span></li>
+   <li><span class="tile pine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h8M8 3v2M6 5c0 4 2 7 5 8M10 5c0 4-2 7-6 9"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg></span><span><b>English and Spanish</b><span>On every role</span></span></li>
+  </ul>
+ </div>
+</section>
 
-<section>
+<section class="s-sand sec">
+ <div class="wrap">
+  <div class="head center" data-reveal><p class="eyebrow amber">How the risk works</p><h2 class="h2">You can’t get stuck with the wrong person.</h2></div>
+  <div class="journey-wrap"><div class="line" aria-hidden="true"><i></i></div>
+  <ol class="journey" data-stagger>
+   <li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c1-4 3.5-6 7-6s6 2 7 6"/><path d="M16 11l2 2 4-4"/></svg></span><span class="n">Step 1</span><h3>Interview your assistant</h3><p>Meet your match on a video call and start only when you are happy.</p></li>
+   <li class="hl"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span><span class="n">Step 2</span><h3>Work together free for a week</h3><p>Your assistant joins your team for a full week at no cost.</p></li>
+   <li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5V3h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg></span><span class="n">Step 3</span><h3>Stay, or stop with 14 days’ notice</h3><p>A simple service agreement. No setup fees.</p></li>
+  </ol></div>
+ </div>
+</section>
+
+<section class="s-paper sec">
  <div class="wrap">
   <div class="head-row">
-   <div class="head" data-reveal><div class="eyebrow">Services</div><h2>Hand off the work that keeps your team from patients.</h2></div>
+   <div class="head" data-reveal><p class="eyebrow">Services</p><h2 class="h2">Hand off the work that keeps your team from patients.</h2></div>
    <a href="services.html" class="link" data-reveal>View all services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
-  <div class="grid g3" data-stagger>
-   <a class="card spot" href="virtual-medical-receptionist.html" style="text-decoration:none"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div><h3>Virtual receptionist</h3><p>Answers calls, books and confirms appointments, returns voicemails and manages your inbox.</p><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="card spot" href="insurance-verification-prior-authorization.html" style="text-decoration:none"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Insurance verification</h3><p>Checks eligibility and benefits before every visit, so there are no surprises at checkout.</p><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="card spot" href="medical-billing-virtual-assistant.html" style="text-decoration:none"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3>Billing & claims</h3><p>Submits claims, posts payments and follows up on denials to keep revenue moving.</p><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="card spot" href="insurance-verification-prior-authorization.html" style="text-decoration:none"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6l1 3H8z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="M9 12h6M9 16h4"/></svg></div><h3>Prior authorization</h3><p>Prepares and submits prior auths, tracks status and chases payers for decisions.</p><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="card spot" href="virtual-medical-scribe.html" style="text-decoration:none"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div><h3>Medical scribe</h3><p>Documents visits in real time so providers finish notes before they leave.</p><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="card spot" href="services.html#admin" style="text-decoration:none"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></div><h3>Medical admin assistant</h3><p>Takes care of referrals, records requests, data entry and daily office tasks.</p><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  <div class="grid g3" data-stagger><a class="card role" href="virtual-medical-receptionist.html">
+ <div class="ph"><img src="assets/img/role-receptionist-1248.webp" srcset="assets/img/role-receptionist-640.webp 640w, assets/img/role-receptionist-1248.webp 1248w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" width="1248" height="832" alt="" loading="lazy" decoding="async"></div>
+ <div class="body"><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/><path d="M16 2v6h6M22 2l-6 6"/></svg></span><span class="from">From $7/hr</span><h3>Virtual medical receptionist</h3><p>Answers calls, books and confirms appointments, returns voicemails and manages your inbox.</p><div class="foot"><span class="chip ok">Booked · Thu 10:30</span><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+</a><a class="card role" href="insurance-verification-prior-authorization.html">
+ <div class="ph"><img src="assets/img/role-insurance-1248.webp" srcset="assets/img/role-insurance-640.webp 640w, assets/img/role-insurance-1248.webp 1248w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" width="1248" height="832" alt="" loading="lazy" decoding="async"></div>
+ <div class="body"><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="from">From $7/hr</span><h3>Insurance verification &amp; prior auth</h3><p>Checks benefits before every visit and tracks prior auths until the payer decides.</p><div class="foot"><span class="chip ok">Prior auth · Approved</span><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+</a><a class="card role" href="medical-billing-virtual-assistant.html">
+ <div class="ph"><img src="assets/img/role-billing-1248.webp" srcset="assets/img/role-billing-640.webp 640w, assets/img/role-billing-1248.webp 1248w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" width="1248" height="832" alt="" loading="lazy" decoding="async"></div>
+ <div class="body"><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><span class="from">From $7/hr</span><h3>Medical billing assistant</h3><p>Submits claims, posts payments and follows up on denials to keep revenue moving.</p><div class="foot"><span class="chip back">Claim · Resubmitted</span><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+</a><a class="card role" href="virtual-medical-scribe.html">
+ <div class="ph"><img src="assets/img/role-scribe-1248.webp" srcset="assets/img/role-scribe-640.webp 640w, assets/img/role-scribe-1248.webp 1248w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" width="1248" height="832" alt="" loading="lazy" decoding="async"></div>
+ <div class="body"><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><span class="from">From $7/hr</span><h3>Remote medical scribe</h3><p>Documents visits live or from recordings, so providers finish notes before they leave.</p><div class="foot"><span class="chip back">Note · Ready to sign</span><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+</a><a class="card role" href="dental-virtual-assistant.html">
+ <div class="ph"><img src="assets/img/role-dental-1248.webp" srcset="assets/img/role-dental-640.webp 640w, assets/img/role-dental-1248.webp 1248w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" width="1248" height="832" alt="" loading="lazy" decoding="async"></div>
+ <div class="body"><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3c-2.5 0-4 2-4 4.5 0 3 1.2 5.5 2 8.5.4 1.7.9 5 2 5s1.4-2.6 1.8-4c.4-1.2.9-1.8 2.2-1.8s1.8.6 2.2 1.8c.4 1.4.7 4 1.8 4s1.6-3.3 2-5c.8-3 2-5.5 2-8.5C20 5 18.5 3 16 3c-1.6 0-2.4.8-4 .8S9.6 3 8 3z"/></svg></span><span class="from">From $7/hr</span><h3>Dental virtual assistant</h3><p>Hygiene recalls, insurance breakdowns and treatment plan follow-up.</p><div class="foot"><span class="chip ok">Recall · 6 patients booked</span><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+</a><a class="card role warm" href="bilingual-medical-virtual-assistant.html">
+ <div class="ph"><span class="tag-illus">Illustrative image</span><img src="assets/img/role-bilingual-1248.webp" srcset="assets/img/role-bilingual-640.webp 640w, assets/img/role-bilingual-1248.webp 1248w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" width="1248" height="832" alt="" loading="lazy" decoding="async"></div>
+ <div class="body"><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h8M8 3v2M6 5c0 4 2 7 5 8M10 5c0 4-2 7-6 9"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg></span><span class="from">From $11.50/hr</span><h3>Bilingual English–Spanish</h3><p>Any role above, for practices with Spanish-speaking patients.</p><div class="foot"><span class="chip ok">Recordatorio · Confirmado</span><span class="link">Learn more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div>
+</a></div>
+  <p class="small muted" style="margin-top:20px">Also: <a href="services.html#admin">medical admin</a>, <a href="services.html#coordination">patient care coordination</a> and <a href="services.html#rpm">remote patient monitoring support</a>.</p>
+ </div>
+</section>
+
+<section class="s-sage flush">
+ <div class="split-edge">
+  <div class="media"><img src="assets/img/front-desk-1248.webp" srcset="assets/img/front-desk-640.webp 640w, assets/img/front-desk-1248.webp 1248w" sizes="(min-width: 1024px) 55vw, 100vw" width="1248" height="832" alt="A tidy clinic front desk with a phone and a notebook" loading="lazy" decoding="async">
+   <div class="float" style="display:flex;gap:10px;align-items:center"><span class="tile pine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/><path d="M16 2v6h6M22 2l-6 6"/></svg></span><div><p style="font-weight:600">Call answered remotely</p><p class="tiny muted">Front desk free for the patient in front of them</p></div></div>
   </div>
- </div>
-</section>
-
-<section class="dark facts-sec">
- <div class="wrap">
-  <div class="head" data-reveal><div class="eyebrow">Why ClinicRelay VA</div><h2>Built for the way medical practices work.</h2></div>
-  <div class="facts" data-stagger><div class="fact"><b>24/7/365</b><h3>Always covered</h3><p>Day shifts, nights, weekends and holidays, in every US time zone.</p></div><div class="fact"><b data-count="2" data-suffix="">2</b><h3>Languages</h3><p>English and Spanish, so every patient is understood.</p></div><div class="fact"><b data-count="45" data-suffix="+">45+</b><h3>Specialties supported</h3><p>From primary care and dental to cardiology and med spas.</p></div><div class="fact"><b data-count="15" data-suffix="+">15+</b><h3>EHR & EMR systems</h3><p>Your assistant works inside the software you already use.</p></div><div class="fact"><b data-count="3" data-suffix="-step">3-step</b><h3>Hiring process</h3><p>Interview, skills test and credibility check before anyone joins.</p></div><div class="fact"><b data-count="1" data-suffix="-week">1-week</b><h3>Free trial</h3><p>See the work first. No setup fees.</p></div></div>
- </div>
-</section>
-
-<section class="lav">
- <div class="wrap split">
-  <div>
-   <div class="eyebrow" data-reveal>Specialties</div>
-   <h2 data-reveal>Support for every kind of medical practice.</h2>
+  <div class="text">
+   <p class="eyebrow" data-reveal>Specialties</p>
+   <h2 class="h2" data-reveal>Support for every kind of medical practice.</h2>
    <p class="lead" data-reveal>From solo clinics to multi-location groups, your assistant is trained in the workflows and software of your specialty.</p>
-   <div class="chips" data-stagger><span>Primary care</span><span>Pediatrics</span><span>Dental</span><span>Mental health</span><span>Dermatology</span><span>Cardiology</span><span>Orthopedics</span><span>OB/GYN</span><span>Urgent care</span><span>Physical therapy</span><span>Med spas</span><span>Multi-location groups</span><a href="services.html#specialties" class="chip-more">+34 more</a></div>
-   <div class="callout" data-reveal><span class="ci">ES</span><p><b style="color:var(--aub)">Spanish-speaking patients?</b> Every role is also available as a bilingual English–Spanish assistant. <a href="bilingual-medical-virtual-assistant.html">Bilingual assistants</a></p></div>
+   <div class="pills" style="margin-top:22px" data-stagger><span>Primary care</span><span>Pediatrics</span><span>Dental</span><span>Mental health</span><span>Dermatology</span><span>Cardiology</span><span>Orthopedics</span><span>OB/GYN</span><span>Urgent care</span><span>Physical therapy</span><span>Med spas</span><span>Multi-location groups</span><a href="services.html#specialties">+34 more</a></div>
+   <div class="callout" data-reveal><span class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h8M8 3v2M6 5c0 4 2 7 5 8M10 5c0 4-2 7-6 9"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg></span><p><b style="color:var(--ink)">Spanish-speaking patients?</b> Every role is also available as a bilingual English–Spanish assistant. <a href="bilingual-medical-virtual-assistant.html">Bilingual assistants</a></p></div>
   </div>
-  <div class="media img-reveal"><img data-parallax src="https://images.pexels.com/photos/7578806/pexels-photo-7578806.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Smiling doctor talking with a patient" loading="lazy" style="height:600px"></div>
  </div>
 </section>
 
-<section>
+<section class="s-paper sec has-bg">
+ <img src="assets/img/hallway-1344.webp" srcset="assets/img/hallway-640.webp 640w, assets/img/hallway-1344.webp 1344w" sizes="100vw" width="1344" height="756" alt="" loading="lazy" decoding="async" class="bg-img">
  <div class="wrap">
   <div class="head-row">
-   <div class="head" data-reveal><div class="eyebrow">How it works</div><h2>From first email to a working assistant.</h2></div>
+   <div class="head" data-reveal><p class="eyebrow">How it works</p><h2 class="h2">From first email to a working assistant.</h2></div>
    <a href="how-it-works.html" class="link" data-reveal>See the full process <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
-  <div style="position:relative"><div class="steps-line" aria-hidden="true"><i></i></div>
-  <ol class="steps s5" data-stagger><li><h3>Tell us what you need</h3><p>Your hours, tasks, software and language.</p></li><li><h3>We match your VMA</h3><p>We shortlist an experienced assistant for your specialty.</p></li><li><h3>You interview them</h3><p>Meet your assistant and start only when you are happy.</p></li><li><h3>Free 1-week trial</h3><p>Your VMA works with your team at no cost.</p></li><li><h3>Keep going</h3><p>Continue part-time or full-time.</p></li></ol></div>
+  <ol class="steps" data-stagger><li><h3>Tell us what you need</h3><p>Your hours, tasks, software and language.</p></li><li><h3>We match your VMA</h3><p>We shortlist an experienced assistant for your specialty.</p></li><li><h3>You interview them</h3><p>Meet your assistant and start only when you are happy.</p></li><li><h3>Free 1-week trial</h3><p>Your VMA works with your team at no cost.</p></li><li><h3>Keep going</h3><p>Continue part-time or full-time.</p></li></ol>
+  <div class="ehr" data-reveal><p>Works inside the EHR and EMR systems you already use</p><span>Epic</span><span>Oracle Health (Cerner)</span><span>athenahealth</span><span>eClinicalWorks</span><span>NextGen</span><span>AdvancedMD</span><span>Tebra / Kareo</span><span>Veradigm</span><span>Office Ally</span><span>Practice Fusion</span><span>DrChrono</span><span>ModMed</span><span>Dentrix</span><span>Eaglesoft</span><span>Open Dental</span></div>
  </div>
 </section>
 
-<section class="lav">
- <div class="wrap split rev">
-  <div>
-   <div class="eyebrow" data-reveal>Security &amp; HIPAA</div>
-   <h2 data-reveal>Patient data stays protected.</h2>
+<section class="band" aria-label="The result">
+ <img src="assets/img/waiting-room-1248.webp" srcset="assets/img/waiting-room-640.webp 640w, assets/img/waiting-room-1248.webp 1248w" sizes="100vw" width="1248" height="832" alt="" loading="lazy" decoding="async" style="object-position:50% 60%">
+ <div class="wrap"><p class="eyebrow">The result</p><p class="band-text" data-reveal>A calm front desk starts with a phone that’s always answered.</p></div>
+</section>
+
+<section class="s-paper sec">
+ <div class="wrap row">
+  <div class="col">
+   <p class="eyebrow" data-reveal>Pricing</p>
+   <h2 class="h2" data-reveal>Simple hourly pricing.</h2>
+   <p class="lead" data-reveal>Training and an account manager included. No setup fees.</p>
+   <div class="mini-plans" data-stagger>
+    <div class="card"><p class="muted">English VMA</p><b>$7<small>/hr</small></b><p class="muted">$8/hour part-time</p></div>
+    <div class="card featured"><p class="muted">Bilingual VMA</p><b>$11.50<small>/hr</small></b><p class="muted">$12.50/hour part-time</p></div>
+   </div>
+   <div class="btns" data-reveal><a href="pricing.html" class="btn btn-dark">Full pricing and terms <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+  <div class="col card" data-reveal style="flex-basis:420px">
+   <h3 style="margin:0">Monthly cost, one full-time person</h3><p class="tiny muted">40 hours a week · estimate</p>
+   <div class="bars">
+    <div class="b1"><div class="lbl"><span>In-house receptionist, with benefits</span><b>$4,810</b></div><i style="width:100%"></i></div>
+    <div class="b2"><div class="lbl"><span>ClinicRelay bilingual VMA</span><b>$1,993</b></div><i style="width:41%"></i></div>
+    <div class="b3"><div class="lbl"><span>ClinicRelay English VMA</span><b>$1,213</b></div><i style="width:25%"></i></div>
+   </div>
+   <p class="tiny muted" style="margin-top:16px">In-house: $27.75/hour, the BLS median wage for healthcare receptionists plus average private-industry benefits. <a href="blog/medical-virtual-assistant-cost.html">How we worked this out</a></p>
+  </div>
+ </div>
+</section>
+
+<section class="s-night sec">
+ <div class="wrap">
+  <div class="head" data-reveal><p class="eyebrow">Why ClinicRelay VA</p><h2 class="h2">Built for the way medical practices work.</h2></div>
+  <div class="figures six" data-stagger><div><b>24/7/365</b><span><strong style="color:var(--on-night);font-weight:600">Always covered.</strong> Day shifts, nights, weekends and holidays, in every US time zone.</span></div><div><b data-count="2" data-suffix="">2</b><span><strong style="color:var(--on-night);font-weight:600">Languages.</strong> English and Spanish, so every patient is understood.</span></div><div><b data-count="45" data-suffix="+">45+</b><span><strong style="color:var(--on-night);font-weight:600">Specialties supported.</strong> From primary care and dental to cardiology and med spas.</span></div><div><b data-count="15" data-suffix="+">15+</b><span><strong style="color:var(--on-night);font-weight:600">EHR & EMR systems.</strong> Your assistant works inside the software you already use.</span></div><div><b data-count="3" data-suffix="-step">3-step</b><span><strong style="color:var(--on-night);font-weight:600">Hiring process.</strong> Interview, skills test and credibility check before anyone joins.</span></div><div><b data-count="1" data-suffix="-week">1-week</b><span><strong style="color:var(--on-night);font-weight:600">Free trial.</strong> See the work first. No setup fees.</span></div></div>
+ </div>
+</section>
+
+<section class="s-sage flush">
+ <div class="split-edge rev">
+  <div class="media"><img src="assets/img/laptop-lock-1344.webp" srcset="assets/img/laptop-lock-640.webp 640w, assets/img/laptop-lock-1344.webp 1344w" sizes="(min-width: 1024px) 55vw, 100vw" width="1344" height="756" alt="A locked laptop on a clinic desk" loading="lazy" decoding="async"></div>
+  <div class="text">
+   <p class="eyebrow" data-reveal>Security &amp; HIPAA</p>
+   <h2 class="h2" data-reveal>Patient data stays protected.</h2>
    <p class="lead" data-reveal>Every assistant is HIPAA-trained and works on locked-down company equipment. We sign a Business Associate Agreement before any patient data is shared.</p>
    <ul class="check" data-stagger><li>BAA signed with every practice</li><li>Company-owned computers with VPN</li><li>Screenshot and USB blocking</li><li>Two-factor login and activity monitoring</li></ul>
-   <div class="cta-row" data-reveal><a href="security.html" class="btn btn-dark">How we protect data <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  </div>
-  <div class="media img-reveal"><img data-parallax src="https://images.pexels.com/photos/7195379/pexels-photo-7195379.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Healthcare worker in scrubs at a laptop" loading="lazy" style="height:560px"></div>
- </div>
-</section>
-
-<section>
- <div class="wrap">
-  <div class="head-row">
-   <div class="head" data-reveal><div class="eyebrow">Pricing</div><h2>Simple hourly pricing.</h2><p class="lead">Training and an account manager included. No setup fees.</p></div>
-   <a href="pricing.html" class="link" data-reveal>Full pricing and terms <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-  </div>
-  <div class="grid g2" data-stagger>
-   <div class="card price-mini spot"><div><h3>English VMA</h3><p class="muted">Fluent English-speaking assistant</p></div><div class="pm-rates"><div><b>$8</b><span>/hour part-time</span></div><div><b>$7</b><span>/hour full-time</span></div></div></div>
-   <div class="card price-mini spot"><div><h3>Bilingual VMA</h3><p class="muted">English and Spanish</p></div><div class="pm-rates"><div><b>$12.50</b><span>/hour part-time</span></div><div><b>$11.50</b><span>/hour full-time</span></div></div></div>
+   <div class="btns" data-reveal><a href="security.html" class="btn btn-dark">How we protect data <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
  </div>
 </section>
 
-<section class="tight">
+<section class="s-paper sec">
  <div class="wrap">
-  <div class="band peach-b" data-reveal>
-   <div><h2>Ready to give your team time back?</h2><p class="lead">Tell us what you need and we will match you with a trained assistant. Your first week is free.</p></div>
-   <div class="cta-row" style="margin-top:0;justify-content:flex-end;align-items:center"><a href="contact.html" class="btn btn-primary">Start free trial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="mailto:info@clinicrelayva.com" class="link">info@clinicrelayva.com</a></div>
+  <div class="cta-card" data-reveal>
+   <img src="assets/img/consult-1344.webp" srcset="assets/img/consult-640.webp 640w, assets/img/consult-1344.webp 1344w" sizes="(min-width: 760px) 58vw, 100vw" width="1344" height="756" alt="" loading="lazy" decoding="async">
+   <span class="tag-illus">Illustrative image</span>
+   <div class="in">
+    <p class="eyebrow amber">Free 1-week trial</p>
+    <h2>Ready to give your team time back?</h2>
+    <p>Tell us what you need and we will match you with a trained assistant. Your first week is free.</p>
+    <div class="btns"><a href="contact.html" class="btn btn-cta btn-lg" data-track="CTA band: start free trial">Start free trial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="mailto:info@clinicrelayva.com" class="link">info@clinicrelayva.com</a></div>
+   </div>
   </div>
  </div>
 </section>
 </main>
-<footer>
+<footer class="site-footer">
  <div class="wrap">
   <div class="f-grid">
    <div>
-    <a href="index.html" class="logo" style="margin-bottom:18px">
-     <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true" style="overflow:visible"><rect x="13" y="20" width="8" height="24" rx="2.5" fill="#FF6A4D"/><rect x="5" y="28" width="24" height="8" rx="2.5" fill="#FF6A4D"/><path d="M36 22a14 14 0 0 1 0 20" fill="none" stroke="#FFF7EE" stroke-width="5" stroke-linecap="round"/><path d="M44 15a23 23 0 0 1 0 34" fill="none" stroke="#C9B6DA" stroke-width="5" stroke-linecap="round"/><path d="M52 8a32 32 0 0 1 0 48" fill="none" stroke="#FFC857" stroke-width="5" stroke-linecap="round"/></svg>
-     <div><div class="logo-word" style="color:#FFF7EE">Clinic<span style="color:#FF6A4D">Relay</span> VA</div><div class="logo-tag" style="color:#C9B6DA">MEDICAL VIRTUAL ASSISTANTS</div></div>
-    </a>
-    <p style="max-width:300px">HIPAA-trained medical virtual assistants for US healthcare practices, available 24/7/365.</p>
+    <a href="index.html" class="logo"><svg width="32" height="32" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="#F7F6F2" stroke-width="7" stroke-linecap="round"><path d="M8.5 39.5V22A14 14 0 0 1 22.5 8"/><path d="M8.5 39.5V22A14 14 0 0 1 22.5 8" transform="rotate(180 24 24)"/></g><circle cx="24" cy="24" r="5" fill="#F0A050"/></svg><span class="logo-word">ClinicRelay</span></a>
+    <p style="max-width:320px">HIPAA-trained medical virtual assistants for US healthcare practices, available 24/7/365.</p>
    </div>
-   <div><h3>Services</h3><ul><li><a href="virtual-medical-receptionist.html">Virtual medical receptionist</a></li><li><a href="virtual-medical-scribe.html">Virtual medical scribe</a></li><li><a href="medical-billing-virtual-assistant.html">Medical billing assistant</a></li><li><a href="insurance-verification-prior-authorization.html">Insurance &amp; prior auth</a></li><li><a href="bilingual-medical-virtual-assistant.html">Bilingual (Spanish) assistants</a></li><li><a href="dental-virtual-assistant.html">Dental virtual assistant</a></li></ul></div>
-   <div><h3>Company</h3><ul><li><a href="about.html">About us</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="security.html">Security &amp; HIPAA</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="faq.html">FAQ</a></li><li><a href="blog.html">Blog</a></li></ul></div>
-   <div><h3>Contact</h3><ul><li><a href="mailto:info@clinicrelayva.com">info@clinicrelayva.com</a></li><li>Miami, Florida</li><li>Available 24/7/365</li><li><a href="contact.html">Start a free trial</a></li></ul></div>
+   <div><h2>Services</h2><ul><li><a href="virtual-medical-receptionist.html">Virtual medical receptionist</a></li><li><a href="virtual-medical-scribe.html">Virtual medical scribe</a></li><li><a href="medical-billing-virtual-assistant.html">Medical billing assistant</a></li><li><a href="insurance-verification-prior-authorization.html">Insurance &amp; prior auth</a></li><li><a href="bilingual-medical-virtual-assistant.html">Bilingual (Spanish) assistants</a></li><li><a href="dental-virtual-assistant.html">Dental virtual assistant</a></li></ul></div>
+   <div><h2>Company</h2><ul><li><a href="about.html">About us</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="security.html">Security &amp; HIPAA</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="faq.html">FAQ</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+   <div><h2>Contact</h2><ul><li><a href="mailto:info@clinicrelayva.com">info@clinicrelayva.com</a></li><li>Miami, Florida</li><li>Available 24/7/365</li><li><a href="contact.html" data-track="Footer: start free trial">Start a free trial</a></li></ul></div>
   </div>
-  <div class="f-bottom"><span>© 2026 ClinicRelay VA. All rights reserved. · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></span><span>HIPAA-trained staff · BAA signed with every client</span></div>
+  <div class="f-bottom"><span>© 2026 ClinicRelay VA. All rights reserved.</span><nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><span>HIPAA-trained staff · BAA signed with every client</span></nav></div>
  </div>
 </footer>
-<div class="sticky-cta"><a href="contact.html" class="btn btn-primary">Start free trial</a></div>
-<script src="assets/site.js"></script>
+<div class="sticky-cta"><a href="contact.html" class="btn btn-cta btn-lg" data-track="Sticky: start free trial">Start free trial <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
