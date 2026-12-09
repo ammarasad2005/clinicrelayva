@@ -19,5 +19,5 @@ A clear written understanding, covering:
 End with a short list of questions for me. Then stop and wait; design work comes in the next steps.
 
 ## How to work with me
-- Talk to me in simple Roman Urdu; written documents in English.
+- Communicate in clear, plain English.
 - Don't invent facts, testimonials, statistics, team size or client counts.

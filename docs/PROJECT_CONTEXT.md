@@ -5,7 +5,7 @@ Last updated: 9 Dec 2026. Read this first, then `HANDOVER.md` and `DEPLOY.md`.
 ## 1. The business
 - **ClinicRelay VA** (https://clinicrelayva.com) supplies HIPAA-trained remote medical virtual assistants to US healthcare practices: virtual receptionist, remote medical scribe, medical billing, insurance verification and prior authorization, dental VA, bilingual English-Spanish VA.
 - Positioning on the site: pricing from $7/hour all-inclusive, client interviews the assistant first, free 1-week trial, BAA signed with every practice, 24/7 coverage in all US time zones, company-owned monitored computers, three-step hiring.
-- Owner: **Muhammad Muneeb**, based in Rawalpindi, Pakistan. Communicates in Roman Urdu / English; replies to him in simple Roman Urdu work best.
+- Owner: **Muhammad Muneeb**, based in Rawalpindi, Pakistan. Communicate in plain English.
 - Business email: info@clinicrelayva.com (Google Workspace). GitHub account: ammarasad2005.
 - Goal right now: get the site ranking and generating 10-15 leads a month; set up a US legal entity and a way to get paid by US clinics.
 
