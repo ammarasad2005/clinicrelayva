@@ -19,7 +19,8 @@ Website and business assets for **ClinicRelay VA** (https://clinicrelayva.com), 
     ├── HANDOVER.md     Full project handover (infra, SEO, listings, LLC, open tasks)
     ├── DEPLOY.md       Build and deploy steps
     ├── PROJECT_CONTEXT.md  Full history, state, rules, open work (read first)
-    └── NEW_SESSION_PROMPT.md  Prompt to start a new AI session
+    ├── REDESIGN_BRIEF.md   Rules and goals for the website redesign
+    └── NEW_SESSION_PROMPT.md  Prompt to start the redesign session
 ```
 
 See `docs/HANDOVER.md` before changing anything.
