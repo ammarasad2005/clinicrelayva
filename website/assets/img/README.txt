@@ -1,6 +1,9 @@
-Put your photos here with these exact names, then ask Claude to rebuild the site:
-  hero.jpg          - top of the homepage (portrait, about 4:5)
-  specialties.jpg   - homepage specialties section (portrait, about 4:5)
-  security.jpg      - homepage and Security page (landscape or portrait)
-  how-it-works.jpg  - How it works page (portrait, about 4:5)
-  about.jpg         - About page (portrait, about 4:5)
+Site photos (v3). Each photo has two files: <name>-640.webp and <name>-<full width>.webp.
+build.py lists every name and its size in IMG_META. To replace a photo, keep the same file names and sizes,
+or update IMG_META to match.
+
+Photos that show people are listed in PEOPLE in build.py and always carry an "Illustrative image" label.
+Never present a photo of a person as ClinicRelay staff or a client.
+
+  check-in, front-desk, hallway, laptop-lock, consult, waiting-room, desk-coffee, laptop, calculator, filing,
+  role-receptionist, role-insurance, role-billing, role-scribe, role-dental, role-bilingual
