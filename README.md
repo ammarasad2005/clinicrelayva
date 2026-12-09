@@ -20,7 +20,7 @@ Website and business assets for **ClinicRelay VA** (https://clinicrelayva.com), 
     ├── DEPLOY.md       Build and deploy steps
     ├── PROJECT_CONTEXT.md  Full history, state, rules, open work (read first)
     ├── REDESIGN_BRIEF.md   Rules and goals for the website redesign
-    └── NEW_SESSION_PROMPT.md  Prompt to start the redesign session
+    └── NEW_SESSION_PROMPT.md  Step 1 prompt for the redesign session (understanding only)
 ```
 
 See `docs/HANDOVER.md` before changing anything.
