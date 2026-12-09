@@ -20,7 +20,7 @@ Lead-gen site for a medical VA business (receptionist, scribe, billing, insuranc
 
 ## SEO done
 Titles/meta/canonical/OG on all pages; Service, FAQPage, BreadcrumbList, BlogPosting schema; 6 service landing pages; 2 sourced blog posts; 404, robots, sitemap.
-Not done: About page decision, Microsoft Clarity, specialty pages, Google Business Profile (virtual office not allowed).
+Not done: About page owner name/photo decision (about.html exists), Microsoft Clarity, specialty pages, Google Business Profile (virtual office not allowed).
 
 ## Directory listings
 | Site | Status | Address | To do |
